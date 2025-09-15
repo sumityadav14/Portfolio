@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sumit Yadav | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  <!-- Header -->
+  <header class="text-center py-12">
+    <h1 class="text-4xl font-bold">Hi 👋, I'm Sumit Yadav</h1>
+    <h2 class="text-lg text-gray-400 mt-2">
+      🚀 Developer | 🌐 Open Source Enthusiast | 📊 Tech Explorer
+    </h2>
+  </header>
+
+  <!-- About Me -->
+  <section class="max-w-3xl mx-auto px-6 py-10">
+    <h2 class="text-2xl font-semibold border-b-2 border-blue-500 inline-block mb-6">About Me</h2>
+    <p class="text-white-300 leading-relaxed">
+      I'm currently a <strong>2nd year B.Tech student</strong> at <strong>ABES Institute of Technology</strong>.
+      I love building projects that solve real-world problems. I’m passionate about learning new technologies
+      and growing as a developer.
+    </p>
+    <ul class="mt-4 list-disc list-inside text-gray-400">
+      <li>🔭 Working on exciting web projects</li>
+      <li>🌱 Learning React, Node.js, and backend development</li>
+      <li>💬 Ask me about JavaScript, Python, and full-stack development</li>
+    </ul>
+  </section>
+
+  <!-- Tech Stack -->
+  <section class="max-w-3xl mx-auto px-6 py-10 text-center">
+    <h2 class="text-2xl font-semibold border-b-2 border-green-500 inline-block mb-6">Tech Stack</h2>
+    <img src="https://skillicons.dev/icons?i=js,python,react,nodejs,express,tailwind,html,css,git,docker,linux" alt="tech stack" class="mx-auto"/>
+  </section>
+
+  <!-- GitHub Stats -->
+  <section class="max-w-4xl mx-auto px-6 py-10 text-center">
+    <h2 class="text-2xl font-semibold border-b-2 border-purple-500 inline-block mb-6">GitHub Stats</h2>
+    <div class="flex flex-col md:flex-row justify-center gap-6">
+      <img src="https://github-readme-stats.vercel.app/api?username=sumityadav14&show_icons=true&theme=tokyonight" alt="GitHub stats" class="rounded-lg shadow-lg"/>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumityadav14&theme=tokyonight" alt="GitHub streak" class="rounded-lg shadow-lg"/>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section class="max-w-4xl mx-auto px-6 py-10 text-center">
+    <h2 class="text-2xl font-semibold border-b-2 border-yellow-500 inline-block mb-6">Certificates</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- Certificate 1 -->
+      <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:scale-105 transform transition cursor-pointer"
+           onclick="openModal('cert1')">
+        <img src="https://udemy-certificate.s3.amazonaws.com/image/UC-e053aba6-d37e-47a5-b290-65abfe2504d9.jpg"
+             alt="Udemy Certificate 1"
+             class="rounded-lg shadow-md mx-auto mb-4"/>
+        <h3 class="text-xl font-bold text-blue-400">Full Stack Web Development (Udemy)</h3>
+        <p class="text-gray-400 mt-2">Issued by: Udemy</p>
+      </div>
+
+      <!-- Certificate 2 -->
+      <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:scale-105 transform transition cursor-pointer"
+           onclick="openModal('cert2')">
+        <img src="https://udemy-certificate.s3.amazonaws.com/image/UC-55b73cff-8067-481f-a76a-cf6ae98ae49f.jpg"
+             alt="Udemy Certificate 2"
+             class="rounded-lg shadow-md mx-auto mb-4"/>
+        <h3 class="text-xl font-bold text-blue-400">PHP FOR BEGINNERS</h3>
+        <p class="text-gray-400 mt-2">Issued by: Udemy</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Modal Overlay -->
+  <div id="certificate-modal" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center hidden p-4 z-50">
+    <div class="relative bg-gray-900 rounded-lg max-w-xl w-full shadow-lg">
+      <button onclick="closeModal()" class="absolute top-2 right-2 text-gray-300 hover:text-white text-2xl">&times;</button>
+
+      <div id="cert1-modal-content" class="p-4 hidden text-center">
+        <img src="https://udemy-certificate.s3.amazonaws.com/image/UC-e053aba6-d37e-47a5-b290-65abfe2504d9.jpg"
+             alt="Full Stack Web Development Certificate"
+             class="rounded-lg shadow-md mx-auto"/>
+        <h3 class="text-xl font-bold text-blue-400 mt-4">Full Stack Web Development (Udemy)</h3>
+        <p class="text-gray-400 mt-2">Issued by: Udemy</p>
+      </div>
+
+      <div id="cert2-modal-content" class="p-4 hidden text-center">
+        <img src="https://udemy-certificate.s3.amazonaws.com/image/UC-55b73cff-8067-481f-a76a-cf6ae98ae49f.jpg"
+             alt="[Your Certificate Title Here]"
+             class="rounded-lg shadow-md mx-auto"/>
+        <h3 class="text-xl font-bold text-green-400 mt-4">[Your Certificate Title Here]</h3>
+        <p class="text-gray-400 mt-2">Issued by: Udemy</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <section class="max-w-3xl mx-auto px-6 py-10 text-center">
+    <h2 class="text-2xl font-semibold border-b-2 border-pink-500 inline-block mb-6">Connect with Me</h2>
+    <div class="flex justify-center gap-6">
+      <a href="https://www.linkedin.com/in/sumit-yadav-522182358?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+        <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" class="h-10"/>
+      </a>
+      <a href="https://x.com/sumityadav14y?t=b6qZ7J59Hc1kkeT7NyOEzA&s=09" target="_blank">
+        <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter" class="h-10"/>
+      </a>
+      <a href="https://github.com/sumityadav14" target="_blank">
+        <img src="https://skillicons.dev/icons?i=github" alt="GitHub" class="h-10"/>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-500">
+    © <span id="year"></span> Sumit Yadav. All Rights Reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function openModal(certId) {
+      document.getElementById('certificate-modal').classList.remove('hidden');
+      document.getElementById('cert1-modal-content').classList.add('hidden');
+      document.getElementById('cert2-modal-content').classList.add('hidden');
+      document.getElementById(certId + '-modal-content').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('certificate-modal').classList.add('hidden');
+    }
+
+    document.getElementById('certificate-modal').addEventListener('click', function(e) {
+      if (e.target.id === 'certificate-modal') {
+        closeModal();
+      }
+    });
+  </script>
+
+</body>
+</html>
